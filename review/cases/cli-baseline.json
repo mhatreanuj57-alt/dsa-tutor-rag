@@ -1,0 +1,8 @@
+{
+  "topic": "CLI",
+  "setup": "Temporary learning corpus with distinct Python, C++ and Java documents and a mock model",
+  "exercise": "Repeat a filtered query through the CLI",
+  "expect": "The selected language matches the UI filter",
+  "variant": "Baseline",
+  "verify": "Run in a disposable workspace and compare the observed output with the expected result. Record the exact inputs."
+}
