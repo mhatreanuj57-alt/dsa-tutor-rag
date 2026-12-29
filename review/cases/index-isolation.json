@@ -1,0 +1,8 @@
+{
+  "topic": "Index",
+  "setup": "Temporary learning corpus with distinct Python, C++ and Java documents and a mock model",
+  "exercise": "Index one file per language",
+  "expect": "All three sources can be retrieved",
+  "variant": "Isolation",
+  "verify": "Run separately in two local fixtures with distinct names. Confirm each output references only its own fixture."
+}
