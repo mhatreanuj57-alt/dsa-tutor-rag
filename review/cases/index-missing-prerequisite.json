@@ -1,0 +1,8 @@
+{
+  "topic": "Index",
+  "setup": "Temporary learning corpus with distinct Python, C++ and Java documents and a mock model",
+  "exercise": "Index one file per language",
+  "expect": "All three sources can be retrieved",
+  "variant": "Missing prerequisite",
+  "verify": "Omit one required input in a copy. Check for an actionable diagnostic and no misleading success report."
+}
