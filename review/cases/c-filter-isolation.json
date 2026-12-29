@@ -1,0 +1,8 @@
+{
+  "topic": "C++ filter",
+  "setup": "Temporary learning corpus with distinct Python, C++ and Java documents and a mock model",
+  "exercise": "Find the vector example",
+  "expect": "The source snippet retains angle brackets",
+  "variant": "Isolation",
+  "verify": "Run separately in two local fixtures with distinct names. Confirm each output references only its own fixture."
+}
