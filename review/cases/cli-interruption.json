@@ -1,0 +1,8 @@
+{
+  "topic": "CLI",
+  "setup": "Temporary learning corpus with distinct Python, C++ and Java documents and a mock model",
+  "exercise": "Repeat a filtered query through the CLI",
+  "expect": "The selected language matches the UI filter",
+  "variant": "Interruption",
+  "verify": "Simulate an interrupted operation in the fixture. Ensure partial results are recognizable and a fresh run can recover."
+}
