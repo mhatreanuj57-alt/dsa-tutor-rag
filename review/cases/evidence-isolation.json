@@ -1,0 +1,8 @@
+{
+  "topic": "Evidence",
+  "setup": "Temporary learning corpus with distinct Python, C++ and Java documents and a mock model",
+  "exercise": "Compare a displayed chunk with its source",
+  "expect": "The cited text can be located in the source",
+  "variant": "Isolation",
+  "verify": "Run separately in two local fixtures with distinct names. Confirm each output references only its own fixture."
+}
