@@ -1,0 +1,8 @@
+{
+  "topic": "Index",
+  "setup": "Temporary learning corpus with distinct Python, C++ and Java documents and a mock model",
+  "exercise": "Index one file per language",
+  "expect": "All three sources can be retrieved",
+  "variant": "Repeat run",
+  "verify": "Repeat without cleaning the workspace. Inspect the resulting state for duplicated operations or stale artifacts."
+}
