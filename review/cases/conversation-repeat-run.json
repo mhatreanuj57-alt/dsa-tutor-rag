@@ -1,0 +1,8 @@
+{
+  "topic": "Conversation",
+  "setup": "Temporary learning corpus with distinct Python, C++ and Java documents and a mock model",
+  "exercise": "Switch between two language chats",
+  "expect": "Histories remain separate",
+  "variant": "Repeat run",
+  "verify": "Repeat without cleaning the workspace. Inspect the resulting state for duplicated operations or stale artifacts."
+}
