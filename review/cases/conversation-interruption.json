@@ -1,0 +1,8 @@
+{
+  "topic": "Conversation",
+  "setup": "Temporary learning corpus with distinct Python, C++ and Java documents and a mock model",
+  "exercise": "Switch between two language chats",
+  "expect": "Histories remain separate",
+  "variant": "Interruption",
+  "verify": "Simulate an interrupted operation in the fixture. Ensure partial results are recognizable and a fresh run can recover."
+}
