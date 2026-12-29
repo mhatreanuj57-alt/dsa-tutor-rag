@@ -1,0 +1,8 @@
+{
+  "topic": "Python filter",
+  "setup": "Temporary learning corpus with distinct Python, C++ and Java documents and a mock model",
+  "exercise": "Ask for the Python-only example",
+  "expect": "Retrieved evidence stays in the Python corpus",
+  "variant": "Interruption",
+  "verify": "Simulate an interrupted operation in the fixture. Ensure partial results are recognizable and a fresh run can recover."
+}
