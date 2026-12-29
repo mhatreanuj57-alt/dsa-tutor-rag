@@ -1,0 +1,8 @@
+{
+  "topic": "Index",
+  "setup": "Temporary learning corpus with distinct Python, C++ and Java documents and a mock model",
+  "exercise": "Index one file per language",
+  "expect": "All three sources can be retrieved",
+  "variant": "Path handling",
+  "verify": "Repeat from a directory named QA Samples 02. Confirm paths remain intact and results match the baseline."
+}
