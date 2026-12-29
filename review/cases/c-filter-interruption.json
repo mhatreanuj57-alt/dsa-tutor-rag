@@ -1,0 +1,8 @@
+{
+  "topic": "C++ filter",
+  "setup": "Temporary learning corpus with distinct Python, C++ and Java documents and a mock model",
+  "exercise": "Find the vector example",
+  "expect": "The source snippet retains angle brackets",
+  "variant": "Interruption",
+  "verify": "Simulate an interrupted operation in the fixture. Ensure partial results are recognizable and a fresh run can recover."
+}
