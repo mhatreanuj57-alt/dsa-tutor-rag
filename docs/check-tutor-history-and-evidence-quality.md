@@ -17,3 +17,9 @@ Compare the decoded string with the original to detect escaping problems.
 Search the indexed source for an unusual phrase from a retrieved passage.
 
 If the phrase exists only in a stale copy, check the index build date before revising prompts.
+
+## Test unsupported questions
+
+Ask for an algorithm absent from a deliberately small fixture.
+
+Distinguish general model knowledge from claims attributed to the supplied notes. Flag invented source references.
