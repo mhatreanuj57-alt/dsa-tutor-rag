@@ -17,3 +17,9 @@ Look for the Python marker and record any Java or C++ source that crosses the fi
 Select Java and ask how the midpoint is computed.
 
 Compare the returned snippet to the Java fixture, including integer division behavior.
+
+## Check C++ symbol retrieval
+
+Ask about a distinctive C++ identifier present in only one indexed note.
+
+Verify the cited passage contains that identifier and the correct file extension.
