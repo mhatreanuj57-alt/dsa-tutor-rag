@@ -23,3 +23,9 @@ If the phrase exists only in a stale copy, check the index build date before rev
 Ask for an algorithm absent from a deliberately small fixture.
 
 Distinguish general model knowledge from claims attributed to the supplied notes. Flag invented source references.
+
+## Compare repeated retrieval
+
+Repeat a query against an unchanged index and record the ordered source identifiers.
+
+Compare retrieval order independently of generated prose so text variation does not mask indexing regressions.
