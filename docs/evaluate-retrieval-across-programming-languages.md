@@ -23,3 +23,9 @@ Compare the returned snippet to the Java fixture, including integer division beh
 Ask about a distinctive C++ identifier present in only one indexed note.
 
 Verify the cited passage contains that identifier and the correct file extension.
+
+## Compare all-language ranking
+
+Repeat the same conceptual query in all-language mode.
+
+Record the first relevant rank per language. A single top answer does not establish balanced retrieval.
