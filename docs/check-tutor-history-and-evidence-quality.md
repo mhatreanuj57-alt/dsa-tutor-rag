@@ -11,3 +11,9 @@ Verify the Python conversation remains available on return and does not appear a
 Use a synthetic question containing quotes and a newline. Export the conversation and parse the file as JSON.
 
 Compare the decoded string with the original to detect escaping problems.
+
+## Trace a missing citation
+
+Search the indexed source for an unusual phrase from a retrieved passage.
+
+If the phrase exists only in a stale copy, check the index build date before revising prompts.
