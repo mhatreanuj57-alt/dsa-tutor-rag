@@ -11,3 +11,9 @@ Keep a table of marker, filename and language to compare against returned source
 Select Python and ask for the binary search example from the fixture.
 
 Look for the Python marker and record any Java or C++ source that crosses the filter.
+
+## Check Java retrieval
+
+Select Java and ask how the midpoint is computed.
+
+Compare the returned snippet to the Java fixture, including integer division behavior.
